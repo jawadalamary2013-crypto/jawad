@@ -12,13 +12,12 @@ html {
 
 body {
     background-color: #0b0f19;
-    /* خلفية داكنة فخمة */
     color: #f8fafc;
     line-height: 1.6;
 }
 
 /* الشريط العلوي (الكبسولة الزجاجية) */
-.الشريط-العلوي {
+.top-bar {
     background: rgba(15, 23, 42, 0.75);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
@@ -35,29 +34,28 @@ body {
     max-width: 980px;
     border-radius: 50px;
     border: 1px solid rgba(56, 189, 248, 0.2);
-    /* إطار سماوي خفيف */
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
     transition: all 0.3s ease;
 }
 
-.الشريط-العلوي .الشعار img {
+.top-bar .logo img {
     width: 95px;
     height: auto;
     display: block;
     transition: transform 0.3s ease;
 }
 
-.الشريط-العلوي .الشعار img:hover {
+.top-bar .logo img:hover {
     transform: scale(1.05);
 }
 
-.الشريط-العلوي .الروابط {
+.top-bar .links {
     display: flex;
     align-items: center;
     gap: 8px;
 }
 
-.الشريط-العلوي .الروابط a {
+.top-bar .links a {
     color: #cbd5e1;
     font-size: 14px;
     font-weight: 600;
@@ -67,23 +65,24 @@ body {
     transition: all 0.3s ease;
 }
 
-.الشريط-العلوي .الروابط a:hover {
+.top-bar .links a:hover {
     color: #38bdf8;
     background-color: rgba(56, 189, 248, 0.1);
 }
 
-.زر-اللغة {
+.language-button {
     color: #38bdf8;
     background-color: rgba(56, 189, 248, 0.12);
     border: 1px solid rgba(56, 189, 248, 0.4);
-    padding: 5px 14px;
+    padding: 6px 14px;
     border-radius: 20px;
     cursor: pointer;
     font-weight: bold;
+    font-family: inherit;
     transition: all 0.3s ease;
 }
 
-.زر-اللغة:hover {
+.language-button:hover {
     background-color: #38bdf8;
     color: #0b0f19;
 }
@@ -93,33 +92,33 @@ body {
     min-height: 100vh;
     display: flex;
     justify-content: center;
+    align-items: center;
     background: radial-gradient(circle at top right, rgba(56, 189, 248, 0.15), #0b0f19 60%);
-    padding-top: 20px;
+    padding: 120px 20px 60px;
 }
 
-.محتوى-الرئيسية {
+.main-container {
     max-width: 1000px;
     display: flex;
     align-items: center;
     gap: 75px;
 }
 
-.صندوق-الصورة img {
+.foto-box img {
     width: 260px;
     height: 260px;
     border-radius: 50%;
     object-fit: cover;
     border: 4px solid #38bdf8;
-    /* إطار سماوي مضيء */
     box-shadow: 0 0 40px rgba(56, 189, 248, 0.25);
     transition: transform 0.3s ease;
 }
 
-.صندوق-الصورة img:hover {
+.foto-box img:hover {
     transform: scale(1.03);
 }
 
-.صندوق-النص h1 {
+.txt-box h1 {
     font-size: 52px;
     font-weight: 800;
     color: #ffffff;
@@ -128,14 +127,14 @@ body {
     line-height: 1.1;
 }
 
-.صندوق-النص p {
+.txt-box p {
     font-size: 18px;
     color: #94a3b8;
     margin-bottom: 28px;
     max-width: 520px;
 }
 
-.زر-رئيسي {
+.main-button {
     display: inline-block;
     background: linear-gradient(135deg, #0284c7, #38bdf8);
     color: #0b0f19;
@@ -146,20 +145,20 @@ body {
     transition: all 0.3s ease;
 }
 
-.زر-رئيسي:hover {
+.main-button:hover {
     transform: translateY(-2px);
     box-shadow: 0 10px 25px rgba(56, 189, 248, 0.4);
 }
 
 /* إعدادات الأقسام المشتركة */
-.حاوية-القسم {
+.section-container {
     max-width: 1100px;
     margin: 0 auto;
     padding: 100px 20px;
     text-align: center;
 }
 
-.عنوان-القسم {
+.section-title {
     font-size: 38px;
     font-weight: 800;
     color: #ffffff;
@@ -174,21 +173,21 @@ body {
     border-bottom: 1px solid rgba(255, 255, 255, 0.06);
 }
 
-.نص-تعريفي {
+.intro-text {
     font-size: 20px;
     color: #cbd5e1;
     max-width: 700px;
     margin: 0 auto 50px;
 }
 
-.شبكة-المعلومات {
+.info-cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 30px;
     text-align: start;
 }
 
-.بطاقة-معلومة {
+.info-card {
     background-color: #1e293b;
     padding: 35px;
     border-radius: 18px;
@@ -196,108 +195,118 @@ body {
     transition: transform 0.3s ease, border-color 0.3s ease;
 }
 
-.بطاقة-معلومة:hover {
+.info-card:hover {
     transform: translateY(-5px);
     border-color: rgba(56, 189, 248, 0.4);
 }
 
-.بطاقة-معلومة h3 {
+.info-card h3 {
     font-size: 22px;
     color: #38bdf8;
     margin-bottom: 12px;
 }
 
-.بطاقة-معلومة p {
+.info-card p {
     color: #94a3b8;
     font-size: 16px;
 }
 
-/* 3. قسم أعمالي */
-#my-works {
+/* 3. قسم مهاراتي الجديد */
+#my-skills {
     background-color: #0b0f19;
 }
 
-.شبكة-المشاريع {
+.skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
-    gap: 30px;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 28px;
     margin-top: 40px;
+    text-align: start;
 }
 
-.بطاقة-مشروع {
+.skill-card {
     background-color: #131c31;
+    padding: 30px;
     border-radius: 18px;
-    overflow: hidden;
     border: 1px solid rgba(255, 255, 255, 0.08);
     transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
-    text-align: start;
     display: flex;
     flex-direction: column;
+    justify-content: space-between;
 }
 
-.بطاقة-مشروع:hover {
-    transform: translateY(-8px);
+.skill-card:hover {
+    transform: translateY(-6px);
     border-color: rgba(56, 189, 248, 0.5);
-    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
 }
 
-.صورة-المشروع {
-    width: 100%;
-    height: 210px;
-    overflow: hidden;
-    background-color: #1e293b;
+.skill-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
 }
 
-.صورة-المشروع img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform 0.4s ease;
-}
-
-.بطاقة-مشروع:hover .صورة-المشروع img {
-    transform: scale(1.06);
-}
-
-.تفاصيل-المشروع {
-    padding: 25px;
-}
-
-.تفاصيل-المشروع h3 {
-    font-size: 20px;
+.skill-header h3 {
+    font-size: 22px;
     font-weight: 700;
     color: #ffffff;
-    margin-bottom: 10px;
 }
 
-.تفاصيل-المشروع p {
+.skill-badge {
+    background-color: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 700;
+    border: 1px solid rgba(56, 189, 248, 0.3);
+}
+
+.skill-card p {
     font-size: 15px;
     color: #94a3b8;
+    margin-bottom: 22px;
     line-height: 1.6;
 }
 
-/* 4. قسم التواصل (بسيط وأنيق) */
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background-color: #1e293b;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #0284c7, #38bdf8);
+    border-radius: 10px;
+}
+
+/* 4. قسم التواصل */
 #contact-me {
     background-color: #0f172a;
     border-top: 1px solid rgba(255, 255, 255, 0.06);
 }
 
-#contact-me .حاوية-القسم {
+#contact-me .section-container {
     padding: 80px 20px;
 }
 
-#contact-me .عنوان-القسم {
+#contact-me .section-title {
     color: #ffffff;
     margin-bottom: 14px;
 }
 
-.وصف-التواصل {
+.contact-description {
     color: #94a3b8;
     margin-bottom: 35px;
     font-size: 17px;
 }
 
-.أزرار-التواصل {
+.contact-buttons {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
@@ -305,7 +314,7 @@ body {
     margin-bottom: 10px;
 }
 
-.زر-تواصل {
+.contact-button {
     background-color: #1e293b;
     color: #f8fafc;
     padding: 13px 28px;
@@ -317,7 +326,7 @@ body {
     transition: all 0.3s ease;
 }
 
-.زر-تواصل:hover {
+.contact-button:hover {
     background-color: #38bdf8;
     color: #0b0f19;
     border-color: #38bdf8;
@@ -327,7 +336,7 @@ body {
 
 /* التجاوب مع شاشات الموبايل */
 @media (max-width: 800px) {
-    .الشريط-العلوي {
+    .top-bar {
         background: rgba(15, 23, 42, 0.9);
         backdrop-filter: blur(14px);
         transform: translateX(-50%);
@@ -341,18 +350,18 @@ body {
         border: 1px solid rgba(56, 189, 248, 0.25);
     }
 
-    .الشريط-العلوي .الشعار img {
+    .top-bar .logo img {
         width: 85px;
     }
 
-    .الشريط-العلوي .الروابط {
+    .top-bar .links {
         width: 100%;
         justify-content: center;
         gap: 6px;
         flex-wrap: wrap;
     }
 
-    .الشريط-العلوي .الروابط a {
+    .top-bar .links a {
         font-size: 13px;
         padding: 6px 12px;
         border-radius: 20px;
@@ -360,48 +369,42 @@ body {
     }
 
     #home {
-        padding-top: 150px;
+        padding-top: 160px;
     }
 
-    .محتوى-الرئيسية {
+    .main-container {
         flex-direction: column;
         text-align: center;
         gap: 30px;
-        padding-top: 20px;
     }
 
-    .صندوق-الصورة img {
+    .foto-box img {
         width: 200px;
         height: 200px;
     }
 
-    .صندوق-النص h1 {
+    .txt-box h1 {
         font-size: 36px;
     }
 
-    .صندوق-النص p {
+    .txt-box p {
         font-size: 16px;
         margin: 0 auto 24px;
     }
 
-    .حاوية-القسم {
+    .section-container {
         padding: 70px 18px;
     }
 
-    .عنوان-القسم {
+    .section-title {
         font-size: 30px;
     }
 
-    .نص-تعريفي {
-        font-size: 17px;
-        margin-bottom: 35px;
+    .contact-buttons {
+        padding: 10px;
     }
 
-    .بطاقة-معلومة {
-        padding: 25px;
-    }
-
-    .زر-تواصل {
+    .contact-button {
         width: 100%;
         max-width: 280px;
         text-align: center;
