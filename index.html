@@ -10,54 +10,52 @@
 </head>
 
 <body>
-
-    <!-- الزر يبدأ بعرض "عربي" لأن الصفحة حالياً بالإنجليزية -->
-
     <header>
-        <nav class="الشريط-العلوي">
-            <div class="الشعار">
+        <nav class="top-bar">
+            <div class="logo">
                 <img src="Gemini.png" alt="Jawad Logo">
             </div>
-            <div class="الروابط">
+            <div class="links">
                 <a href="#home" data-ar="الرئيسية" data-en="Home">Home</a>
                 <a href="#who-am-i" data-ar="من أنا" data-en="Who Am I">Who Am I</a>
-                <a href="#my-works" data-ar="أعمالي" data-en="My Works">My Works</a>
+                <a href="#my-skills" data-ar="مهاراتي" data-en="My Skills">My Skills</a>
                 <a href="#contact-me" data-ar="اتصل بي" data-en="Contact Me">Contact Me</a>
-                <button id="lang-toggle" class="زر-اللغة">عربي</button>
-
+                <button id="lang-toggle" class="language-button">عربي</button>
             </div>
         </nav>
     </header>
 
     <main>
         <section id="home">
-            <div class="محتوى-الرئيسية">
-                <div class="صندوق-الصورة">
+            <div class="main-container">
+                <div class="foto-box">
                     <img src="WhatsApp.jpeg" alt="Jawad Photo">
                 </div>
-                <div class="صندوق-النص">
+                <div class="txt-box">
                     <h1 data-ar="مرحباً، أنا جواد" data-en="Hello, I'm JAWAD">Hello, I'm JAWAD</h1>
                     <p data-ar="أبني تجارب ويب نظيفة وإبداعية وحديثة. أتعلم حالياً HTML و CSS لتحويل الأفكار الإبداعية إلى واقع رقمي."
                         data-en="I build clean, creative, and modern web experiences. Currently learning HTML & CSS to turn creative ideas into digital reality.">
                         I build clean, creative, and modern web experiences. Currently learning HTML & CSS to turn
                         creative ideas into digital reality.
                     </p>
-                    <a href="#my-works" class="زر-رئيسي" data-ar="شاهد أعمالي" data-en="View My Works">View My Works</a>
+                    <a href="#my-skills" class="main-button" data-ar="استكشف مهاراتي"
+                        data-en="Explore My Skills">Explore My Skills</a>
                 </div>
             </div>
         </section>
 
+        <!-- قسم من أنا بصيغته الأصلية تماماً -->
         <section id="who-am-i">
-            <div class="حاوية-القسم">
-                <h2 class="عنوان-القسم" data-ar="من أنا" data-en="About Me">About Me</h2>
-                <p class="نص-تعريفي" data-ar="أنا جواد، أعمل كمبرمج ولدي شغف كبير بتطوير الويب والتكنولوجيا."
+            <div class="section-container">
+                <h2 class="section-title" data-ar="من أنا" data-en="About Me">About Me</h2>
+                <p class="intro-text" data-ar="أنا جواد، أعمل كمبرمج ولدي شغف كبير بتطوير الويب والتكنولوجيا."
                     data-en="I am Jawad, working as a programmer with a strong passion for web development and technology.">
                     I am <strong>Jawad</strong>, working as a <strong>programmer</strong> with a strong passion for web
                     development and technology.
                 </p>
 
-                <div class="شبكة-المعلومات">
-                    <div class="بطاقة-معلومة">
+                <div class="info-cards">
+                    <div class="info-card">
                         <h3 data-ar="ما هي البرمجة بالنسبة لي؟" data-en="What is Programming to Me?">What is Programming
                             to Me?</h3>
                         <p data-ar="البرمجة هي فن كتابة التعليمات لأجهزة الكمبيوتر، وتحويل الأكواد والأفكار الخام إلى مواقع تفاعلية وأدوات عملية يستفيد منها الناس."
@@ -66,7 +64,8 @@
                             into interactive websites and practical tools that people can use.
                         </p>
                     </div>
-                    <div class="بطاقة-معلومة">
+
+                    <div class="info-card">
                         <h3 data-ar="الهدف من هذا الموقع" data-en="Goal of This Website">Goal of This Website</h3>
                         <p data-ar="أنشأت هذا الموقع ليكون مساحتي الشخصية لمشاركة مشاريعي، وتتبع رحلة تعلمي، وتطوير مهاراتي باستمرار."
                             data-en="I created this website to be my personal space to share my projects, track my learning journey, and continuously improve my skills.">
@@ -78,74 +77,77 @@
             </div>
         </section>
 
-        <!-- قسم أعمالي -->
-        <section id="my-works">
-            <div class="حاوية-القسم">
-                <h2 class="عنوان-القسم" data-ar="أعمالي" data-en="My Works">My Works</h2>
-                <div class="شبكة-المشاريع">
-                    <div class="بطاقة-مشروع">
-                        <div class="صورة-المشروع">
-                            <img src="blay.jpeg" alt="Millionaire Game">
+        <!-- قسم مهاراتي الجديد -->
+        <section id="my-skills">
+            <div class="section-container">
+                <h2 class="section-title" data-ar="مهاراتي" data-en="My Skills">My Skills</h2>
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <h3>HTML5</h3>
+                            <span class="skill-badge">90%</span>
                         </div>
-                        <div class="تفاصيل-المشروع">
-                            <h3 data-ar="من سيربح المليون؟" data-en="Who Wants to Be a Millionaire?">Who Wants to Be a
-                                Millionaire?</h3>
-                            <p data-ar="لعبة مسابقات تفاعلية يختار فيها اللاعب إجابة ويضغط على إظهار الإجابة للتحقق منها. مصممة للمتعة والترفيه."
-                                data-en="An interactive quiz game where the player selects an option and clicks 'Show Answer' to verify it. Designed for fun and entertainment.">
-                                An interactive quiz game where the player selects an option and clicks "Show Answer" to
-                                verify it. Designed for fun and entertainment.
-                            </p>
+                        <p data-ar="بناء الهياكل الأساسية لصفحات الويب وتنظيم العناصر والنصوص والروابط بطريقة نظيفة وصحيحة."
+                            data-en="Building the core structure of web pages and organizing elements, text, and links cleanly and semantically.">
+                            Building the core structure of web pages and organizing elements, text, and links cleanly
+                            and semantically.
+                        </p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 90%;"></div>
                         </div>
                     </div>
 
-                    <div class="بطاقة-مشروع">
-                        <div class="صورة-المشروع">
-                            <img src="shob.jpeg" alt="Online Store">
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <h3>CSS3</h3>
+                            <span class="skill-badge">85%</span>
                         </div>
-                        <div class="تفاصيل-المشروع">
-                            <h3 data-ar="متجر إلكتروني حديث" data-en="Modern Online Store">Modern Online Store</h3>
-                            <p data-ar="واجهة متجر إلكتروني تضم ثلاث فئات من المنتجات. التمرير يعرض المواصفات، والنقر على المربع الأزرق ينقلك للمتاجر."
-                                data-en="An e-commerce interface featuring three product categories. Hovering displays specifications, and clicking the blue box links to online retailers.">
-                                An e-commerce interface featuring three product categories. Hovering displays
-                                specifications, and clicking the blue box links to online retailers.
-                            </p>
+                        <p data-ar="تنسيق المواقع، اختيار الألوان المتناسقة، وإضافة التأثيرات البصرية والظلال لجعل التصميم جذاباً."
+                            data-en="Styling websites, choosing harmonious colors, and adding visual effects and shadows to make designs attractive.">
+                            Styling websites, choosing harmonious colors, and adding visual effects and shadows to make
+                            designs attractive.
+                        </p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 85%;"></div>
                         </div>
                     </div>
 
-                    <div class="بطاقة-مشروع">
-                        <div class="صورة-المشروع">
-                            <img src="jawa.jpeg" alt="Traffic Light Project">
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <h3>Responsive Design</h3>
+                            <span class="skill-badge">80%</span>
                         </div>
-                        <div class="تفاصيل-المشروع">
-                            <h3 data-ar="إشارة مرور ذكية" data-en="Smart Traffic Light">Smart Traffic Light</h3>
-                            <p data-ar="محاكاة بصرية نظيفة لنظام إشارة مرور تم بناؤها ليتم دمجها في تطبيقات الويب التفاعلية مستقبلاً."
-                                data-en="A clean visual simulation of a traffic light system built to be integrated into various interactive web applications in the future.">
-                                A clean visual simulation of a traffic light system built to be integrated into various
-                                interactive web applications in the future.
-                            </p>
+                        <p data-ar="ضبط المواقع باستخدام Flexbox و Grid و Media Queries لتعمل بسلاسة على الهواتف والشاشات الكبيرة."
+                            data-en="Adapting websites using Flexbox, Grid, and Media Queries to work smoothly on both mobile phones and large screens.">
+                            Adapting websites using Flexbox, Grid, and Media Queries to work smoothly on both mobile
+                            phones and large screens.
+                        </p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 80%;"></div>
                         </div>
                     </div>
+
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- قسم التواصل -->
     <footer id="contact-me">
-        <div class="حاوية-القسم">
-            <h2 class="عنوان-القسم" data-ar="اتصل بي" data-en="Contact Me">Contact Me</h2>
-            <p class="وصف-التواصل" data-ar="لا تتردد في التواصل معي للتعاون أو لإلقاء التحية!"
+        <div class="section-container">
+            <h2 class="section-title" data-ar="اتصل بي" data-en="Contact Me">Contact Me</h2>
+            <p class="contact-description" data-ar="لا تتردد في التواصل معي للتعاون أو لإلقاء التحية!"
                 data-en="Feel free to reach out for collaborations or just a friendly hello!">
                 Feel free to reach out for collaborations or just a friendly hello!
             </p>
-            <div class="أزرار-التواصل">
-                <a href="https://www.facebook.com/?locale=ar_AR" target="_blank" class="زر-تواصل" data-ar="فيسبوك"
+            <div class="contact-buttons">
+                <a href="https://facebook.com" target="_blank" class="contact-button" data-ar="فيسبوك"
                     data-en="Facebook">Facebook</a>
-                <a href="https://www.instagram.com/jawad661680?jplx=dGM3ZDZjaGk4b215&utm_source=qr" target="_blank"
-                    class="زر-تواصل" data-ar="انستغرام" data-en="Instagram">Instagram</a>
-                <a href="mailto:jawadalamary2013@gmail.com" class="زر-تواصل" data-ar="ايميل" data-en="Email Me">Email
-                    Me</a>
-                <a href="https://wa.me/963964939286" target="_blank" class="زر-تواصل" data-ar="واتساب"
+                <a href="https://instagram.com" target="_blank" class="contact-button" data-ar="انستغرام"
+                    data-en="Instagram">Instagram</a>
+                <a href="mailto:jawadalamary2013@gmail.com" class="contact-button" data-ar="ايميل"
+                    data-en="Email Me">Email Me</a>
+                <a href="https://wa.me" target="_blank" class="contact-button" data-ar="واتساب"
                     data-en="WhatsApp">WhatsApp</a>
             </div>
         </div>
@@ -153,20 +155,14 @@
 
     <script>
         const toggleBtn = document.getElementById('lang-toggle');
-        // تصحيح: الحالة الابتدائية للصفحة هي الإنجليزية
         let currentLang = 'en';
 
         toggleBtn.addEventListener('click', () => {
             currentLang = currentLang === 'en' ? 'ar' : 'en';
-
-            // تغيير اتجاه الصفحة ولغتها
             document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
             document.documentElement.lang = currentLang;
-
-            // تغيير نص الزر ليعرض اللغة الأخرى المتاحة
             toggleBtn.textContent = currentLang === 'ar' ? 'English' : 'عربي';
 
-            // تبديل النصوص لجميع العناصر المجهزة
             document.querySelectorAll('[data-en]').forEach(element => {
                 element.textContent = element.getAttribute(`data-${currentLang}`);
             });
