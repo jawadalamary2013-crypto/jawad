@@ -16,7 +16,6 @@ body {
     line-height: 1.6;
 }
 
-/* الشريط العلوي (الكبسولة الزجاجية) */
 .top-bar {
     background: rgba(15, 23, 42, 0.75);
     backdrop-filter: blur(16px);
@@ -55,36 +54,28 @@ body {
     gap: 8px;
 }
 
-.top-bar .links a {
+.top-bar .links a,
+.language-button {
     color: #cbd5e1;
+    background-color: transparent;
+    border: none;
     font-size: 14px;
     font-weight: 600;
+    font-family: inherit;
     text-decoration: none;
     padding: 8px 16px;
     border-radius: 30px;
+    cursor: pointer;
     transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
 }
 
-.top-bar .links a:hover {
+.top-bar .links a:hover,
+.language-button:hover {
     color: #38bdf8;
     background-color: rgba(56, 189, 248, 0.1);
-}
-
-.language-button {
-    color: #38bdf8;
-    background-color: rgba(56, 189, 248, 0.12);
-    border: 1px solid rgba(56, 189, 248, 0.4);
-    padding: 6px 14px;
-    border-radius: 20px;
-    cursor: pointer;
-    font-weight: bold;
-    font-family: inherit;
-    transition: all 0.3s ease;
-}
-
-.language-button:hover {
-    background-color: #38bdf8;
-    color: #0b0f19;
 }
 
 /* 1. القسم الرئيسي */
@@ -150,7 +141,6 @@ body {
     box-shadow: 0 10px 25px rgba(56, 189, 248, 0.4);
 }
 
-/* إعدادات الأقسام المشتركة */
 .section-container {
     max-width: 1100px;
     margin: 0 auto;
@@ -211,7 +201,6 @@ body {
     font-size: 16px;
 }
 
-/* 3. قسم مهاراتي الجديد */
 #my-skills {
     background-color: #0b0f19;
 }
@@ -334,7 +323,6 @@ body {
     box-shadow: 0 8px 20px rgba(56, 189, 248, 0.3);
 }
 
-/* التجاوب مع شاشات الموبايل */
 @media (max-width: 800px) {
     .top-bar {
         background: rgba(15, 23, 42, 0.9);
@@ -361,7 +349,8 @@ body {
         flex-wrap: wrap;
     }
 
-    .top-bar .links a {
+    .top-bar .links a,
+    .language-button {
         font-size: 13px;
         padding: 6px 12px;
         border-radius: 20px;
