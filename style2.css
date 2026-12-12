@@ -1,0 +1,409 @@
+/* إعدادات عامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+    background-color: #f8fafc;
+    color: #0f172a;
+    line-height: 1.6;
+}
+
+/* الشريط العلوي (الكبسولة الزجاجية) */
+.top-bar {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 28px;
+    position: fixed;
+    z-index: 9999;
+    top: 18px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 980px;
+    border-radius: 50px;
+    border: 1px solid rgba(2, 132, 199, 0.15);
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    transition: all 0.3s ease;
+}
+
+.top-bar .logo img {
+    width: 95px;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.top-bar .logo img:hover {
+    transform: scale(1.05);
+}
+
+.top-bar .links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.top-bar .links a,
+.language-button {
+    color: #334155;
+    background-color: transparent;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: inherit;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.top-bar .links a:hover,
+.language-button:hover {
+    color: #0284c7;
+    background-color: rgba(2, 132, 199, 0.08);
+}
+
+/* 1. القسم الرئيسي */
+#home {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top right, rgba(2, 132, 199, 0.12), #f8fafc 60%);
+    padding: 120px 20px 60px;
+}
+
+.main-container {
+    max-width: 1000px;
+    display: flex;
+    align-items: center;
+    gap: 75px;
+}
+
+.foto-box img {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #0284c7;
+    box-shadow: 0 15px 35px rgba(2, 132, 199, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.foto-box img:hover {
+    transform: scale(1.03);
+}
+
+.txt-box h1 {
+    font-size: 52px;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 16px;
+    letter-spacing: -1.5px;
+    line-height: 1.1;
+}
+
+.txt-box p {
+    font-size: 18px;
+    color: #475569;
+    margin-bottom: 28px;
+    max-width: 520px;
+}
+
+.main-button {
+    display: inline-block;
+    background: linear-gradient(135deg, #0284c7, #0ea5e9);
+    color: #ffffff;
+    padding: 14px 32px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.main-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(2, 132, 199, 0.35);
+}
+
+/* إعدادات الأقسام المشتركة */
+.section-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 38px;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 20px;
+    letter-spacing: -1px;
+}
+
+/* 2. قسم من أنا */
+#who-am-i {
+    background-color: #ffffff;
+    border-top: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.intro-text {
+    font-size: 20px;
+    color: #334155;
+    max-width: 700px;
+    margin: 0 auto 50px;
+}
+
+.info-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    text-align: start;
+}
+
+.info-card {
+    background-color: #f8fafc;
+    padding: 35px;
+    border-radius: 18px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.03);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(2, 132, 199, 0.4);
+    box-shadow: 0 12px 25px rgba(15, 23, 42, 0.06);
+}
+
+.info-card h3 {
+    font-size: 22px;
+    color: #0284c7;
+    margin-bottom: 12px;
+}
+
+.info-card p {
+    color: #475569;
+    font-size: 16px;
+}
+
+/* 3. قسم مهاراتي الجديد */
+#my-skills {
+    background-color: #f8fafc;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 28px;
+    margin-top: 40px;
+    text-align: start;
+}
+
+.skill-card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 18px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.03);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(2, 132, 199, 0.5);
+    box-shadow: 0 15px 30px rgba(15, 23, 42, 0.08);
+}
+
+.skill-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.skill-header h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.skill-badge {
+    background-color: rgba(2, 132, 199, 0.1);
+    color: #0284c7;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 700;
+    border: 1px solid rgba(2, 132, 199, 0.25);
+}
+
+.skill-card p {
+    font-size: 15px;
+    color: #475569;
+    margin-bottom: 22px;
+    line-height: 1.6;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background-color: #e2e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #0284c7, #38bdf8);
+    border-radius: 10px;
+}
+
+/* 4. قسم التواصل */
+#contact-me {
+    background-color: #ffffff;
+    border-top: 1px solid #e2e8f0;
+}
+
+#contact-me .section-container {
+    padding: 80px 20px;
+}
+
+#contact-me .section-title {
+    color: #0f172a;
+    margin-bottom: 14px;
+}
+
+.contact-description {
+    color: #475569;
+    margin-bottom: 35px;
+    font-size: 17px;
+}
+
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 10px;
+}
+
+.contact-button {
+    background-color: #f8fafc;
+    color: #0f172a;
+    padding: 13px 28px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    border: 1px solid #cbd5e1;
+    transition: all 0.3s ease;
+}
+
+.contact-button:hover {
+    background-color: #0284c7;
+    color: #ffffff;
+    border-color: #0284c7;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(2, 132, 199, 0.25);
+}
+
+/* التجاوب مع شاشات الموبايل */
+@media (max-width: 800px) {
+    .top-bar {
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(14px);
+        transform: translateX(-50%);
+        flex-direction: column;
+        padding: 12px 16px;
+        gap: 10px;
+        top: 12px;
+        width: 94%;
+        left: 50%;
+        border-radius: 22px;
+        border: 1px solid rgba(2, 132, 199, 0.2);
+    }
+
+    .top-bar .logo img {
+        width: 85px;
+    }
+
+    .top-bar .links {
+        width: 100%;
+        justify-content: center;
+        gap: 6px;
+        flex-wrap: wrap;
+    }
+
+    .top-bar .links a,
+    .language-button {
+        font-size: 13px;
+        padding: 6px 12px;
+        border-radius: 20px;
+        background-color: #f1f5f9;
+        color: #1e293b;
+    }
+
+    #home {
+        padding-top: 160px;
+    }
+
+    .main-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .foto-box img {
+        width: 200px;
+        height: 200px;
+    }
+
+    .txt-box h1 {
+        font-size: 36px;
+    }
+
+    .txt-box p {
+        font-size: 16px;
+        margin: 0 auto 24px;
+    }
+
+    .section-container {
+        padding: 70px 18px;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+
+    .contact-buttons {
+        padding: 10px;
+    }
+
+    .contact-button {
+        width: 100%;
+        max-width: 280px;
+        text-align: center;
+    }
+}

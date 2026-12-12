@@ -20,7 +20,8 @@
                 <a href="#who-am-i" data-ar="من أنا" data-en="Who Am I">Who Am I</a>
                 <a href="#my-skills" data-ar="مهاراتي" data-en="My Skills">My Skills</a>
                 <a href="#contact-me" data-ar="اتصل بي" data-en="Contact Me">Contact Me</a>
-                <button id="lang-toggle" class="language-button">عربي</button>
+                <button id="lang-toggle" class="language-button">English</button>
+                <a href="jawad.html" data-ar="الوضع الفاتح" data-en="Light Mode">Light Mode</a>
             </div>
         </nav>
     </header>
@@ -44,7 +45,7 @@
             </div>
         </section>
 
-        <!-- قسم من أنا بصيغته الأصلية تماماً -->
+        <!-- قسم من أنا -->
         <section id="who-am-i">
             <div class="section-container">
                 <h2 class="section-title" data-ar="من أنا" data-en="About Me">About Me</h2>
@@ -77,7 +78,7 @@
             </div>
         </section>
 
-        <!-- قسم مهاراتي الجديد -->
+        <!-- قسم مهاراتي -->
         <section id="my-skills">
             <div class="section-container">
                 <h2 class="section-title" data-ar="مهاراتي" data-en="My Skills">My Skills</h2>
@@ -143,28 +144,30 @@
             <div class="contact-buttons">
                 <a href="https://facebook.com" target="_blank" class="contact-button" data-ar="فيسبوك"
                     data-en="Facebook">Facebook</a>
-                <a href="https://instagram.com" target="_blank" class="contact-button" data-ar="انستغرام"
+                <a href="https://instagram.com" target="_blank" class="contact-button" data-ar="إنستغرام"
                     data-en="Instagram">Instagram</a>
                 <a href="mailto:jawadalamary2013@gmail.com" class="contact-button" data-ar="ايميل"
                     data-en="Email Me">Email Me</a>
                 <a href="https://wa.me" target="_blank" class="contact-button" data-ar="واتساب"
                     data-en="WhatsApp">WhatsApp</a>
+
             </div>
         </div>
     </footer>
 
     <script>
-        const toggleBtn = document.getElementById('lang-toggle');
+        const langBtn = document.getElementById('lang-toggle');
+        const htmlTag = document.documentElement;
         let currentLang = 'en';
 
-        toggleBtn.addEventListener('click', () => {
+        langBtn.addEventListener('click', () => {
             currentLang = currentLang === 'en' ? 'ar' : 'en';
-            document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
-            document.documentElement.lang = currentLang;
-            toggleBtn.textContent = currentLang === 'ar' ? 'English' : 'عربي';
+            htmlTag.setAttribute('lang', currentLang);
+            htmlTag.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+            langBtn.textContent = currentLang === 'ar' ? 'عربي' : 'English';
 
-            document.querySelectorAll('[data-en]').forEach(element => {
-                element.textContent = element.getAttribute(`data-${currentLang}`);
+            document.querySelectorAll('[data-ar][data-en]').forEach(el => {
+                el.textContent = el.getAttribute(`data-${currentLang}`);
             });
         });
     </script>
